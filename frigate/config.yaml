@@ -1,5 +1,5 @@
 name: Frigate Rockchip
-version: 78fb5ee-standard-arm64
+version: 0f44a69-standard-arm64
 panel_icon: "mdi:cctv"
 panel_title: Frigate
 slug: frigate-rk
