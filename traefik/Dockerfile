@@ -2,7 +2,7 @@ ARG BUILD_FROM=ghcr.io/home-assistant/base:latest
 FROM $BUILD_FROM
 
 ARG BUILD_ARCH
-ARG TRAEFIK_VERSION=3.8.2
+ARG TRAEFIK_VERSION=3.8.3
 
 RUN case "${BUILD_ARCH}" in \
         aarch64) TRAEFIK_ARCH="arm64" ;; \
