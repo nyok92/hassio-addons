@@ -1,4 +1,4 @@
 # Changelog
 
-## 3.1.6
-* 📈 Updated Traefik to 3.1.6
+## 3.8.3
+* 📈 Updated Traefik to 3.8.3
